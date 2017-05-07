@@ -1,22 +1,22 @@
 
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/status
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/button
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/accelerometer
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/gestures
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/led
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/vibro
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/buzzer
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_warn
-* /GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_out
-* /GHOUST/server/changegame
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/status
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/button
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/accelerometer
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/gestures
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/led
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/vibro
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/buzzer
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_warn
+* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_out
+* GHOUST/server/changegame
 
 
 --
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/status
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/status
 
 currently not in use
 
@@ -27,14 +27,14 @@ should state CONNECTED / DISCONNECTED, maybe the server will handle this.
 
 the **events** tree is reports events that happen at the client side.
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/button
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/button
 
 contains CLICK or LONGPRESS .. pretty self explaining. duh?
 
 
 --
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/accelerometer
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/accelerometer
 
 currently reports:
 
@@ -48,7 +48,7 @@ currently this is a value that is higher than an accumulated sum of shock events
 
 --
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/gestures
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/gestures
 
 
 * PORTRAIT_UP
@@ -71,7 +71,7 @@ maybe this should be triggeed ofer an MQTT config request for menu setups and su
 
 --
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
 
 **contains integer 0-1023**
 
@@ -90,7 +90,7 @@ maybe this should be triggeed ofer an MQTT config request for menu setups and su
 
 the config tree sets values and state on the client.
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/led
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/led
 
 RAW:1023,1023,1023  
 
@@ -110,7 +110,7 @@ maybe some rainbow animation or something similar..
 
 --
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/vibro
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/vibro
 
 PRESET:\<1-4\>
 
@@ -127,7 +127,7 @@ RAW:\<frequency\>,\<duration\>
 --
 
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/buzzer
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/buzzer
 
 
 PRESET:\<1-5\>
@@ -143,7 +143,7 @@ setzt buzzer to a frequency for a certain time.  (nonblocking)
 
 --
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_warn
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_warn
 
 sets the threshold before an WARNSHOCK event is triggered
 
@@ -153,7 +153,7 @@ currently defaults to 10.0
  
 --
 
-/GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_out
+GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_out
 
 sets the threshold before an OUTSHOCK event is triggered
 
@@ -163,6 +163,6 @@ currently defaults to 20.0
 
 --
 
-/GHOUST/server/changegame
+GHOUST/server/changegame
 
 makes the server change the game. payload is a comma-separated list of the game(s) to be started. all current games will be stopped and the new ones initialized.
