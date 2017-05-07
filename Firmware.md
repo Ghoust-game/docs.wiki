@@ -14,9 +14,5 @@ The Current firmware release (1.0) depends on the following Libraries and Framew
 
 Most these Libraries are available directly inside the Arduino Environment and can be installed via the "Add library" feature of arduino.
 
-MQTT doku  is found at the [game wiki](https://github.com/Ghoust-game/ghoust/wiki/MQTT-tree)
-
-
-
 TODO: Setup Arduino environment from scratch, take screenshots, put here.
 
