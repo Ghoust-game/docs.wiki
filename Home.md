@@ -5,3 +5,4 @@ You find information on the
 * [Hardware](Hardware)
 * [Python Game code](Python)
 * [MQTT tree documentation](MQTT)
+* [Raspberry Pi Setup](RaspberryPi)
