@@ -1,17 +1,22 @@
-
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/status
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/button
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/accelerometer
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/gestures
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/led
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/vibro
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/buzzer
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_warn
-* GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_out
-* GHOUST/server/changegame
+| Topic | Payload | Info |
+| --- | --- | --- |
+| `GHOUST/clients/{clientId}/status` | ? | ? |
+| `GHOUST/clients/{clientId}/events` | ? | ? |
+| `GHOUST/clients/{clientId}/events/button` | ? | ? |
+| `GHOUST/clients/{clientId}/events/accelerometer` | ? | ? |
+| `GHOUST/clients/{clientId}/events/gestures` | ? | ? |
+| `GHOUST/clients/{clientId}/events/battery` | ? | ? |
+| `GHOUST/clients/{clientId}/config` | ? | ? |
+| `GHOUST/clients/{clientId}/config/led` | ? | ? |
+| `GHOUST/clients/{clientId}/config/vibro` | ? | ? |
+| `GHOUST/clients/{clientId}/config/buzzer` | ? | ? |
+| `GHOUST/clients/{clientId}/config/accel_warn` | ? | ? |
+| `GHOUST/clients/{clientId}/config/accel_out` | ? | ? |
+| `GHOUST/server/changegame` | `name` | Change server game mode |
+| `GHOUST/server/status/gamemodes` | `name1,name2,...` | List game modes [Retained Message] |
+| `GHOUST/server/status/activegames` | `id:name1,id:name2,...` | List active game [Retained Message] |
+| `GHOUST/server/version/{componentName}/latest` | `version` | Info about latest version of a software component |
+| `GHOUST/server/version/{componentName}/current` | `version` | Info about current version of a software component |
 
 
 --
