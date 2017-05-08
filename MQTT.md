@@ -35,7 +35,7 @@ should state CONNECTED / DISCONNECTED, maybe the server will handle this.
 contains CLICK or LONGPRESS .. pretty self explaining. duh?
 
 
---
+---
 
 ## `GHOUST/clients/{clientId}/events/accelerometer`
 
@@ -64,7 +64,8 @@ reports orientation of the chip.
 
 could be used in configuration for example
 
-maybe this should be triggeed ofer an MQTT config request for menu setups and such.
+maybe this should be triggered ofer an MQTT config request for menu setups and such.
+
 ---
 
 ## `GHOUST/clients/{clientId}/events/battery`
