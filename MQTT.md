@@ -85,18 +85,24 @@ the config tree sets values and state on the client.
 
 `RAW:1023,1023,1023`
 
-= R,G,B each field NEEDS to be 4 bytes long currently.
+= R,G,B<,TIMEOUT(ms)>
 
-0023 instead of ,23,  for example RAW:0023,0512,1023
+for example RAW:0,1023,1023
 
-there will be a fourth parameter for a timeout that will be triggered over a timer asynchronously.
+set RED=off, GREEN=full, BLUE=full as default state of the led
 
 
-TBD: 
+for example RAW:1023,0,0,500
+
+set RED=full,GREEN=off,BLUE=off for half a second
+
+after half a second the leds are set back to the last default state (see above)
 
 PRESET:\<1-5\> 
 
-maybe some rainbow animation or something similar..
+PRESET:1 = a rainbow animation
+
+RESET:2  = blue fade in/out
 
 
 ---
@@ -112,6 +118,8 @@ these need to be tested and implemented
 also documentation needs to be written..
 
 RAW:\<frequency\>,\<duration\>
+
+This event is BLOCKING and should NOT be triggered DURING an active game but on the end/beginnning of a game.
 
 
 ---
