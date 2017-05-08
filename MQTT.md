@@ -19,27 +19,25 @@
 | `GHOUST/server/version/{componentName}/current` | `version` | Info about current version of a software component |
 
 
---
+---
 
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/status
+## `GHOUST/clients/{clientId}/status`
 
 currently not in use
 
 should state CONNECTED / DISCONNECTED, maybe the server will handle this.
 
 
---
+---
 
-the **events** tree is reports events that happen at the client side.
-
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/button
+## `GHOUST/clients/{clientId}/events/button`
 
 contains CLICK or LONGPRESS .. pretty self explaining. duh?
 
 
 --
 
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/accelerometer
+## `GHOUST/clients/{clientId}/events/accelerometer`
 
 currently reports:
 
@@ -51,9 +49,9 @@ currently reports:
 
 currently this is a value that is higher than an accumulated sum of shock events over a certain time.
 
---
+---
 
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/gestures
+## `GHOUST/clients/{clientId}/events/gestures`
 
 
 * PORTRAIT_UP
@@ -67,16 +65,9 @@ reports orientation of the chip.
 could be used in configuration for example
 
 maybe this should be triggeed ofer an MQTT config request for menu setups and such.
+---
 
-
-
-
-
-
-
---
-
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
+## `GHOUST/clients/{clientId}/events/battery`
 
 **contains integer 0-1023**
 
@@ -85,19 +76,13 @@ GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/events/battery
 * danger zone is ! <450 for LIPO operated ghoust clients
 * might differ for batteries and NiMH reloadable batteries
 
-
-
-
-
-
-
---
+---
 
 the config tree sets values and state on the client.
 
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/led
+## `GHOUST/clients/{clientId}/config/led`
 
-RAW:1023,1023,1023  
+`RAW:1023,1023,1023`
 
 = R,G,B each field NEEDS to be 4 bytes long currently.
 
@@ -113,9 +98,9 @@ PRESET:\<1-5\>
 maybe some rainbow animation or something similar..
 
 
---
+---
 
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/vibro
+## `GHOUST/clients/{clientId}/config/vibro`
 
 PRESET:\<1-4\>
 
@@ -128,11 +113,10 @@ also documentation needs to be written..
 RAW:\<frequency\>,\<duration\>
 
 
+---
 
---
 
-
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/buzzer
+## `GHOUST/clients/{clientId}/config/buzzer`
 
 
 PRESET:\<1-5\>
@@ -146,9 +130,9 @@ RAW:\<frequency\>,\<duration\>
 
 setzt buzzer to a frequency for a certain time.  (nonblocking)
 
---
+---
 
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_warn
+## `GHOUST/clients/{clientId}/config/accel_warn`
 
 sets the threshold before an WARNSHOCK event is triggered
 
@@ -156,9 +140,9 @@ expects a float value
 
 currently defaults to 10.0
  
---
+---
 
-GHOUST/clients/GHOUST_\<ID1\>-\<ID2\>/config/accel_out
+## `GHOUST/clients/{clientId}/config/accel_out`
 
 sets the threshold before an OUTSHOCK event is triggered
 
@@ -166,8 +150,8 @@ expects a float value
 
 currently defaults to 20.0 
 
---
+---
 
-GHOUST/server/changegame
+## `GHOUST/server/changegame`
 
 makes the server change the game. payload is a comma-separated list of the game(s) to be started. all current games will be stopped and the new ones initialized.
