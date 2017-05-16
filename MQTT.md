@@ -12,6 +12,8 @@
 | `GHOUST/clients/{clientId}/config/buzzer` | ? | ? |
 | `GHOUST/clients/{clientId}/config/accel_warn` | ? | ? |
 | `GHOUST/clients/{clientId}/config/accel_out` | ? | ? |
+| `GHOUST/clients/{clientId}/config/accelerometer` | RESET | resets the accelerometer and delta values to 0 |
+| `GHOUST/clients/{clientId}/config/name` | ? | Sets the devices NAME (displayed in web frontend) |
 | `GHOUST/server/changegame` | `name` | Change server game mode |
 | `GHOUST/server/status/gamemodes` | `name1,name2,...` | List game modes [Retained Message] |
 | `GHOUST/server/status/activegames` | `id:name1,id:name2,...` | List active game [Retained Message] |
