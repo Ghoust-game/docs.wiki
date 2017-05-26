@@ -1,17 +1,15 @@
 | Topic | Payload | Info |
 | --- | --- | --- |
 | `GHOUST/clients/{clientId}/status` | ? | ? |
-| `GHOUST/clients/{clientId}/events` | ? | ? |
-| `GHOUST/clients/{clientId}/events/button` | ? | ? |
-| `GHOUST/clients/{clientId}/events/accelerometer` | ? | ? |
-| `GHOUST/clients/{clientId}/events/gestures` | ? | ? |
-| `GHOUST/clients/{clientId}/events/battery` | ? | ? |
-| `GHOUST/clients/{clientId}/config` | ? | ? |
-| `GHOUST/clients/{clientId}/config/led` | ? | ? |
-| `GHOUST/clients/{clientId}/config/vibro` | ? | ? |
-| `GHOUST/clients/{clientId}/config/buzzer` | ? | ? |
-| `GHOUST/clients/{clientId}/config/accel_warn` | ? | ? |
-| `GHOUST/clients/{clientId}/config/accel_out` | ? | ? |
+| `GHOUST/clients/{clientId}/events/button` | PRESS or LONGPRESS | ? |
+| `GHOUST/clients/{clientId}/events/accelerometer` | OUTSHOCK (\<val\>) or WARNSHOCK (\<val\>) | ? |
+| `GHOUST/clients/{clientId}/events/gestures` |  | See below |
+| `GHOUST/clients/{clientId}/events/battery` | 0-1023  | current battery level |
+| `GHOUST/clients/{clientId}/config/led` | PRESET:1-4 or RAW:0-1023,\<duration\> | ? |
+| `GHOUST/clients/{clientId}/config/motor` | PRESET:1-4 or RAW:0-1023,\<duration\> | ? |
+| `GHOUST/clients/{clientId}/config/buzzer` | PRESET:1-4 or RAW:0-1023,\<duration\> | ? :
+| `GHOUST/clients/{clientId}/config/accel_warn` | \<float\> | Set Threshold for WARNSHOCK event |
+| `GHOUST/clients/{clientId}/config/accel_out` | \<float\> |  Set Threshold for OUTSHOCK event |
 | `GHOUST/clients/{clientId}/config/accelerometer` | RESET | resets the accelerometer and delta values to 0 |
 | `GHOUST/clients/{clientId}/config/name` | ? | Sets the devices NAME (displayed in web frontend) |
 | `GHOUST/server/changegame` | `name` | Change server game mode |
@@ -109,7 +107,7 @@ RESET:2  = blue fade in/out
 
 ---
 
-## `GHOUST/clients/{clientId}/config/vibro`
+## `GHOUST/clients/{clientId}/config/motor`
 
 PRESET:\<1-4\>
 
